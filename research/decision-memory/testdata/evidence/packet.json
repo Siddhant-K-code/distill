@@ -1,0 +1,35 @@
+{
+  "schema": "review-evidence-packet/v0",
+  "integrity": "VALID",
+  "target": {
+    "repo": "demo/greetings",
+    "pr": 7,
+    "task": "friendlier-label",
+    "base": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "intent": {
+    "summary": "Use a friendlier greeting.",
+    "source": {"source_id": "intent", "pointer": "/summary"}
+  },
+  "criteria": [
+    {
+      "id": "hello",
+      "text": "Greeting is Hello.",
+      "source": {"source_id": "intent", "pointer": "/criteria/0"}
+    }
+  ],
+  "sources": [
+    {
+      "id": "intent",
+      "path": "intent.input",
+      "retained_path": "sources/intent.txt",
+      "sha256": "8159f62754bd66bbb2cb2f04574876fed4eebbd63ee7317e117451415569459c",
+      "type": "intent",
+      "version": 0,
+      "origin": "fixture author",
+      "admission": "SYNTHETIC",
+      "lines": [1, 18]
+    }
+  ]
+}

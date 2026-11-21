@@ -1,0 +1,40 @@
+[
+  {
+    "id": "greeting-v1",
+    "statement": "Use a friendlier greeting.",
+    "rationale": "Make the synthetic greeter less abrupt.",
+    "scope": {
+      "repository": "synthetic-greetings",
+      "decision": "greeting-text"
+    },
+    "owner": "synthetic-maintainer",
+    "synthetic_packet": {
+      "sha256": "866bdc67ae11d7798d021418307a4a89ac1f10fb95e3ba8fea4808b7c26ae69c",
+      "source_locator": "intent#/summary"
+    },
+    "change_revision": "synthetic-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "effective_version": 1,
+    "supersedes": [],
+    "approval_ref": "simulated-review-v1"
+  },
+  {
+    "id": "greeting-v2",
+    "statement": "Use Hello as the greeting.",
+    "rationale": "Choose a specific greeting for the synthetic example.",
+    "scope": {
+      "repository": "synthetic-greetings",
+      "decision": "greeting-text"
+    },
+    "owner": "synthetic-maintainer",
+    "synthetic_packet": {
+      "sha256": "866bdc67ae11d7798d021418307a4a89ac1f10fb95e3ba8fea4808b7c26ae69c",
+      "source_locator": "intent#/criteria/0"
+    },
+    "change_revision": "synthetic-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "effective_version": 2,
+    "supersedes": [
+      "greeting-v1"
+    ],
+    "approval_ref": "simulated-review-v2"
+  }
+]
